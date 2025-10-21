@@ -8,7 +8,7 @@ import streamlit as st
 import pandas as pd
 from helper import regFunc, getFunc, db
 
-st.title("Online Registration")
+st.title("Online Registration Demo")
 
 name = st.text_input("Fullname", "")
 age = st.number_input("How old are you")
